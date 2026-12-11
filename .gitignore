@@ -1,0 +1,16 @@
+# Fichiers de PyCharm et environnements virtuels
+.idea/
+.venv/
+venv/
+Corrige/
+
+# Fichiers temporaires Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+coverage/
+
+# Modèles entraînés (lourds, on peut les recréer avec les notebooks)
+models/
+
+# Archives déjà décompressées
+data/*.zip
